@@ -1,0 +1,4 @@
+# The corpus is fingerprint-stable only if every checkout sees identical
+# bytes: CLM's gates hash deck lines, and CRLF drift is a documented
+# cache/fingerprint landmine. Everything here is text, always LF.
+* text=auto eol=lf
