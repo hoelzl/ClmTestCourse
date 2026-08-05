@@ -1,0 +1,11 @@
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_110_shared\topic_110_code_heavy\slides_numpy_old.de.py:627: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_110_shared\topic_110_code_heavy\slides_numpy_old.en.py:626: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_120_localized\topic_110_companion_subdir\slides_010_chatbot_decorators.de.py:154: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_120_localized\topic_110_companion_subdir\slides_010_chatbot_decorators.de.py:299: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_120_localized\topic_110_companion_subdir\slides_010_chatbot_decorators.de.py:327: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_120_localized\topic_110_companion_subdir\slides_010_chatbot_decorators.de.py:464: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_120_localized\topic_110_companion_subdir\slides_010_chatbot_decorators.en.py:463: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_200_refusals\topic_110_idless_localized\slides_basic_data_types_long.de.py:52: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_200_refusals\topic_110_idless_localized\slides_basic_data_types_long.de.py:55: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_300_cpp\topic_130_project_pool\project_120_caesar_cipher.de.cpp:128: non-ASCII in code line kept verbatim
+C:\Users\tc\Programming\Python\Courses\Own\ClmTestCourse\slides\module_300_cpp\topic_130_project_pool\project_120_caesar_cipher.en.cpp:128: non-ASCII in code line kept verbatim
