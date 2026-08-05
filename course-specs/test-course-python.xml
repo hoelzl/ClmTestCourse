@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Python half of the ClmTestCourse corpus (hoelzl/clm#682): every
+     Python-token deck, including the refusal module — validate is EXPECTED
+     to report findings there; that is what those decks exist for. An
+     executing build needs the usual course runtime (numpy/pandas/openai);
+     CI consumes this corpus parse/diff-grade only. -->
+<course>
+    <name>
+        <de>CLM Testkurs (Python)</de>
+        <en>CLM Test Course (Python)</en>
+    </name>
+    <prog-lang>python</prog-lang>
+    <description>
+        <de>Kuratiertes Testkorpus für die CLM-Regressionsgates.</de>
+        <en>Curated test corpus for the CLM regression gates.</en>
+    </description>
+    <certificate>
+        <de>Kein Zertifikat — Testmaterial.</de>
+        <en>No certificate — test material.</en>
+    </certificate>
+    <project-slug>clm-test-course</project-slug>
+    <sections>
+        <section id="pools">
+            <name><de>Positionspools</de><en>Positional pools</en></name>
+            <topics>
+                <topic>giant_pool</topic>
+                <topic>wide_pool</topic>
+            </topics>
+        </section>
+        <section id="shared">
+            <name><de>Geteilte Zellen</de><en>Shared cells</en></name>
+            <topics>
+                <topic>code_heavy</topic>
+            </topics>
+        </section>
+        <section id="localized">
+            <name><de>Lokalisierte Decks</de><en>Localized decks</en></name>
+            <topics>
+                <topic>companion_subdir</topic>
+                <topic>command_py</topic>
+            </topics>
+        </section>
+        <section id="observations">
+            <name><de>Beobachtungen</de><en>Observations</en></name>
+            <topics>
+                <topic>one_sided</topic>
+                <topic>shared_divergence</topic>
+            </topics>
+        </section>
+        <section id="layouts">
+            <name><de>Layouts</de><en>Layouts</en></name>
+            <topics>
+                <topic>companion_sibling</topic>
+            </topics>
+        </section>
+        <section id="refusals">
+            <name><de>Verweigerungsformen</de><en>Refusal shapes</en></name>
+            <topics>
+                <topic>idless_localized</topic>
+                <topic>duplicate_id</topic>
+                <topic>idless_anchor</topic>
+                <topic>idless_narrative</topic>
+                <topic>legacy_title</topic>
+            </topics>
+        </section>
+    </sections>
+</course>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The C++ half of the ClmTestCourse corpus (hoelzl/clm#682): the
+     //-comment-token decks. An executing build needs a C++ kernel; CI
+     consumes this corpus parse/diff-grade only. -->
+<course>
+    <name>
+        <de>CLM Testkurs (C++)</de>
+        <en>CLM Test Course (C++)</en>
+    </name>
+    <prog-lang>cpp</prog-lang>
+    <description>
+        <de>Kuratiertes Testkorpus für die CLM-Regressionsgates.</de>
+        <en>Curated test corpus for the CLM regression gates.</en>
+    </description>
+    <certificate>
+        <de>Kein Zertifikat — Testmaterial.</de>
+        <en>No certificate — test material.</en>
+    </certificate>
+    <project-slug>clm-test-course-cpp</project-slug>
+    <sections>
+        <section id="cpp">
+            <name><de>C++-Decks</de><en>C++ decks</en></name>
+            <topics>
+                <topic>static_strategy</topic>
+                <topic>command_cpp</topic>
+                <topic>project_pool</topic>
+            </topics>
+        </section>
+    </sections>
+</course>

@@ -8,6 +8,24 @@ halves and voiceover companions are included (no images, data files, or
 cassettes). The buildable HTTP-cassette topic for hoelzl/clm#681 will be
 authored separately and added later.
 
+## Course specs
+
+`course-specs/test-course-python.xml` and `test-course-cpp.xml` (one per
+`prog-lang`, like the real repos) make every spec-driven CLM surface work
+against this corpus — `clm validate SPEC --deep`, `clm course decks`,
+`clm export outline`, the sync verbs over a spec'd tree. Deep validation
+**intentionally reports findings** in `module_200_refusals` and
+`module_130_observations`; that is what those decks exist for (currently
+4 errors + 1 warning, all by design). An *executing* `clm build` needs the
+same runtime any course does (numpy/openai for the Python decks, a C++
+kernel for the cpp module) — CI consumes this corpus parse/diff-grade only.
+
+## License
+
+[CC BY-NC-SA 4.0](LICENSE) — Attribution, NonCommercial, ShareAlike.
+Deliberately more restrictive than CLM's MIT: the sanitized decks derive
+from the maintainer's course material.
+
 ## What is in here
 
 16 DE/EN split-deck pairs chosen by measurement (see the manifest) to cover

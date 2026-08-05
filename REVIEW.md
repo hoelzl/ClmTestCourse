@@ -30,14 +30,17 @@ a local git repo with no remote. Review, then decide.
    comments were replaced). Spot-checks found no prose there, but it was not
    exhaustively enumerated.
 
-## Open decisions for you
+## Decisions (recorded 2026-08-05, maintainer review)
 
-- **License / repo visibility**: no license file yet; pick one before
-  publishing (the derived decks are your content).
-- **Repo name**: staged as `ClmTestCourse`; the clm-side wiring will use
-  whatever name you choose.
-- Keep or replace the BBC/Overlord string (1., above).
-- Keep or neutralize deck stems and slide ids (2., above).
+- **License**: CC BY-NC-SA 4.0 (maintainer chose a non-commercial,
+  attribution, share-alike variant; the `LICENSE` file carries the legal
+  code).
+- **Repo name**: `ClmTestCourse`, as staged.
+- **BBC/Overlord string**: KEPT (the deck's charm).
+- **Deck stems and slide ids**: KEPT as-is.
+- **Course specs**: added (`course-specs/`, one per prog-lang) so the corpus
+  works with every spec-driven CLM surface; executing builds need the usual
+  course runtime and are not a CI concern.
 
 ## What happens after your approval
 
